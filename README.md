@@ -1,2 +1,3 @@
-# smart-task-manager-4hep
-SaaS product repository for smart task management
+# Smart Task Manager 4Hep
+
+Automated issue comment bot repository.
